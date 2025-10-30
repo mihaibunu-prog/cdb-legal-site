@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset 
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://cdb-legal.ro/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://cdb-legal.ro/despre-noi</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://cdb-legal.ro/contact</loc>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Specializări -->
+  <url>
+    <loc>https://cdb-legal.ro/dreptul-afacerilor</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cdb-legal.ro/dreptul-civil</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cdb-legal.ro/dreptul-administrativ</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cdb-legal.ro/dreptul-penal</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Avocați -->
+  <url>
+    <loc>https://cdb-legal.ro/avocat-dan-adrian-caramidariu</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cdb-legal.ro/avocat-maximilian-andrei-druta</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cdb-legal.ro/avocat-mihai-bunu</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cdb-legal.ro/avocat-dorian-faur</loc>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Publicații -->
+  <url>
+    <loc>https://cdb-legal.ro/publicatii</loc>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>

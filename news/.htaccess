@@ -1,0 +1,12 @@
+#Access-Control-Allow-Origin "*"
+#<IfModule mod_headers.c>
+#    Header set Access-Control-Allow-Origin "*"
+#</IfModule>
+RewriteEngine off
+RewriteEngine on
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-l
+
+RewriteRule ^([^/]*)(.html)$ index.php?page=$1 [L]
