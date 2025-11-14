@@ -74,29 +74,29 @@
 												<li <? if($page=="acasa") echo 'class="active"';?>>
 													<a href="<?=$url?>/">Acasă</a>
 												</li>
-												<li <? if($page=="despre-noi") echo 'class="active"';?> > <a href="<?=$url?>/despre-noi.html">Despre noi</a></li>
+												<li <? if($page=="despre-noi") echo 'class="active"';?> > <a href="<?=$url?>/index.php?page=despre-noi">Despre noi</a></li>
 												<li class="dropdown <? if($page=="dreptul-afacerilor" || $page=="dreptul-civil" || $page=="dreptul-administrativ") echo 'class="active"';?>">
 													<a href="#">Specializări</a>
 													<ul>
-														<li><a href="<?=$url?>/dreptul-afacerilor.html">Dreptul afacerilor</a></li>
-														<li><a href="<?=$url?>/dreptul-civil.html">Dreptul civil</a></li>
-														<li><a href="<?=$url?>/dreptul-administrativ.html">Dreptul administrativ</a></li>
-														<li><a href="<?=$url?>/dreptul-penal.html">Dreptul penal</a></li>
+														<li><a href="<?=$url?>/index.php?page=dreptul-afacerilor">Dreptul afacerilor</a></li>
+														<li><a href="<?=$url?>/index.php?page=dreptul-civil">Dreptul civil</a></li>
+														<li><a href="<?=$url?>/index.php?page=dreptul-administrativ">Dreptul administrativ</a></li>
+														<li><a href="<?=$url?>/index.php?page=dreptul-penal">Dreptul penal</a></li>
 													</ul>
 												</li>
 												<li class="dropdown <? if($page=="av-dr-dan-adrian-caramidariu" || $page=="av-dr-maximilian-andrei-druta") echo 'class="active"';?> ">
 													<a href="#">Avocați</a>
 													<ul>
-														<li><a href="<?=$url?>/av-dr-dan-adrian-caramidariu.html">Av. dr. Dan-Adrian CĂRĂMIDARIU</a></li>
-														<li><a href="<?=$url?>/av-dr-maximilian-andrei-druta.html">Av. dr. Maximilian-Andrei DRUȚĂ</a></li>
-														<li><a href="<?=$url?>/av-mihai-bunu.html">Av. Mihai BUNU</a></li>
-														<li><a href="<?=$url?>/av-dorian-faur.html">Av. Dorian FAUR</a></li>
+														<li><a href="<?=$url?>/index.php?page=av-dr-dan-adrian-caramidariu">Av. dr. Dan-Adrian CĂRĂMIDARIU</a></li>
+														<li><a href="<?=$url?>/index.php?page=av-dr-maximilian-andrei-druta">Av. dr. Maximilian-Andrei DRUȚĂ</a></li>
+														<li><a href="<?=$url?>/index.php?page=av-mihai-bunu">Av. Mihai BUNU</a></li>
+														<li><a href="<?=$url?>/index.php?page=av-dorian-faur">Av. Dorian FAUR</a></li>
 													</ul>
 												</li>
 												<li <? if($page=="publicatii") echo 'class="active"';?>> 
-													<a href="<?=$url?>/publicatii.html">Publicații</a>
+													<a href="<?=$url?>/index.php?page=publicatii">Publicații</a>
 												</li>
-												<li <? if($page=="contact") echo 'class="active"';?>><a href="<?=$url?>/contact.html">Contact</a></li>
+												<li <? if($page=="contact") echo 'class="active"';?>><a href="<?=$url?>/index.php?page=contact">Contact</a></li>
 											</ul>
                                        </div>
                                     </div>
@@ -111,7 +111,7 @@
                                     </a>
                                  </div>
                                  <div class="pbmit-header-header-button">
-                                    <a href="contact-us.html" class=" pbmit-btn pbmit-btn-global">
+                                    <a href="https://www.linkedin.com/company/cdb-legal" target="_blank" rel="noopener" class=" pbmit-btn pbmit-btn-global">
                                        <span class="pbmit-header-button-text-1"><i class="fa fa-linkedin"></i></span>				
                                     </a>
                                  </div>

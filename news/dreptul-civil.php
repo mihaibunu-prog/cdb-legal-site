@@ -12,7 +12,7 @@
                         <div class="pbmit-breadcrumb-inner">
                            <span><a title="Acasă" href="<?=$url?>/" class="home"><span></span></a></span>
                           <!-- <span class="sep"><i class="pbmit-base-icon-right-small"></i></span>-->
-                           <span><span class="post-root post post-post current-item"><a href="<?=$url?>/dreptul-civil.html"></a></span></span>
+                           <span><span class="post-root post post-post current-item"><a href="<?=$url?>/index.php?page=dreptul-civil"></a></span></span>
                         </div>
                      </div>
                   </div>
