@@ -23,8 +23,8 @@
             <div class="textwidget">
               <ul>
                 <li><a href="/">Acasă</a></li>
-                <li><a href="/despre-noi.html">Despre noi</a></li>
-                <li><a href="/contact.html">Contact</a></li>
+                <li><a href="/index.php?page=despre-noi">Despre noi</a></li>
+                <li><a href="/index.php?page=contact">Contact</a></li>
               </ul>
             </div>
           </div>
@@ -36,10 +36,10 @@
               <h3 class="widget-title">Specializări</h3>
               <div class="textwidget">
                 <ul>
-                  <li><a href="/dreptul-afacerilor.html">Dreptul afacerilor</a></li>
-                  <li><a href="/dreptul-civil.html">Dreptul civil</a></li>
-                  <li><a href="/dreptul-administrativ.html">Dreptul administrativ</a></li>
-                  <li><a href="/dreptul-penal.html">Dreptul penal</a></li>
+                  <li><a href="/index.php?page=dreptul-afacerilor">Dreptul afacerilor</a></li>
+                  <li><a href="/index.php?page=dreptul-civil">Dreptul civil</a></li>
+                  <li><a href="/index.php?page=dreptul-administrativ">Dreptul administrativ</a></li>
+                  <li><a href="/index.php?page=dreptul-penal">Dreptul penal</a></li>
                 </ul>
               </div>
             </div>
@@ -88,8 +88,8 @@
               <div class="menu-copyright-menu-container">
                 <ul class="pbmit-footer-menu">
                   <li class="menu-item"><a href="/">Acasă</a></li>
-                  <li class="menu-item"><a href="/despre-noi.html">Despre noi</a></li>
-                  <li class="menu-item"><a href="/contact.html">Contact</a></li>
+                  <li class="menu-item"><a href="/index.php?page=despre-noi">Despre noi</a></li>
+                  <li class="menu-item"><a href="/index.php?page=contact">Contact</a></li>
                 </ul>
               </div>
             </div>

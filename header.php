@@ -194,6 +194,49 @@ if (isset($page) && $page === 'noutati' && isset($pages) && $pages > 1) {
       }
     </style>
     
+<?php if (PHP_SAPI === 'cli-server'): ?>
+    <script>
+      (() => {
+        let lastSeen = null;
+        const pollIntervalMs = 1500;
+
+        const reload = () => {
+          if (document.hidden) {
+            const onVisible = () => {
+              document.removeEventListener('visibilitychange', onVisible);
+              window.location.reload();
+            };
+            document.addEventListener('visibilitychange', onVisible);
+          } else {
+            window.location.reload();
+          }
+        };
+
+        const poll = async () => {
+          try {
+            const res = await fetch(`/livereload.php?_=${Date.now()}`, { cache: 'no-store' });
+            if (!res.ok) {
+              throw new Error(`Status ${res.status}`);
+            }
+            const data = await res.json();
+            if (typeof data.timestamp === 'number') {
+              if (lastSeen === null) {
+                lastSeen = data.timestamp;
+              } else if (data.timestamp > lastSeen) {
+                reload();
+                return;
+              }
+            }
+          } catch (err) {
+            console.warn('Live reload: polling failed', err);
+          }
+          window.setTimeout(poll, pollIntervalMs);
+        };
+
+        poll();
+      })();
+    </script>
+<?php endif; ?>
   </head>
   <body>
     <!-- page wrapper -->
@@ -235,7 +278,7 @@ if (isset($page) && $page === 'noutati' && isset($pages) && $pages > 1) {
   </li>
 
   <li <?= (isset($page)&&$page=="despre-noi") ? 'class="active"' : '' ?>>
-    <a href="<?=$url?>/despre-noi.html">Despre noi</a>
+    <a href="<?=$url?>/index.php?page=despre-noi">Despre noi</a>
   </li>
 
   <li <?= (isset($page)&&$page=="noutati") ? 'class="active"' : '' ?>>
@@ -260,15 +303,15 @@ if (isset($page) && $page === 'noutati' && isset($pages) && $pages > 1) {
 <li class="dropdown <?= $isSpec ? 'active' : '' ?>">
   <a href="#">Specializări</a>
   <ul>
-    <li><a href="<?=$url?>/dreptul-afacerilor.html">Dreptul afacerilor</a></li>
-    <li><a href="<?=$url?>/dreptul-civil.html">Dreptul civil</a></li>
-    <li><a href="<?=$url?>/dreptul-penal.html">Dreptul penal</a></li>
-    <li><a href="<?=$url?>/dreptul-administrativ.html">Dreptul administrativ</a></li>
-<li><a href="<?=$url?>/drept-fiscal.php">Drept fiscal</a></li>
-    <li><a href="<?=$url?>/dreptul-muncii.html">Dreptul muncii</a></li>
-    <li><a href="<?=$url?>/asigurari-sociale.html">Asigurări sociale</a></li>
-    <li><a href="<?=$url?>/drept-contraventional.html">Drept contravențional</a></li>
-    <li><a href="<?=$url?>/gdpr.html">Protecția datelor (GDPR)</a></li>
+    <li><a href="<?=$url?>/index.php?page=dreptul-afacerilor">Dreptul afacerilor</a></li>
+    <li><a href="<?=$url?>/index.php?page=dreptul-civil">Dreptul civil</a></li>
+    <li><a href="<?=$url?>/index.php?page=dreptul-penal">Dreptul penal</a></li>
+    <li><a href="<?=$url?>/index.php?page=dreptul-administrativ">Dreptul administrativ</a></li>
+<li><a href="<?=$url?>/index.php?page=dreptul-fiscal">Drept fiscal</a></li>
+    <li><a href="<?=$url?>/index.php?page=dreptul-muncii">Dreptul muncii</a></li>
+    <li><a href="<?=$url?>/index.php?page=asigurari-sociale">Asigurări sociale</a></li>
+    <li><a href="<?=$url?>/index.php?page=drept-contraventional">Drept contravențional</a></li>
+    <li><a href="<?=$url?>/index.php?page=gdpr">Protecția datelor (GDPR)</a></li>
   </ul>
 </li>
 
@@ -276,20 +319,20 @@ if (isset($page) && $page === 'noutati' && isset($pages) && $pages > 1) {
   <li class="dropdown <?= (isset($page) && strpos($page,'av-')===0) ? 'active' : '' ?>">
     <a href="#">Avocați</a>
     <ul>
-      <li><a href="<?=$url?>/av-dr-dan-adrian-caramidariu.html">Av. dr. Dan-Adrian CĂRĂMIDARIU</a></li>
-      <li><a href="<?=$url?>/av-dr-maximilian-andrei-druta.html">Av. dr. Maximilian-Andrei DRUȚĂ</a></li>
-      <li><a href="<?=$url?>/av-mihai-bunu.html">Av. Mihai BUNU</a></li>
-     <li><a href="<?=$url?>/av-dr-alexandra-bob.html">Av. dr. Alexandra BOB</a></li>
-      <li><a href="<?=$url?>/av-dorian-faur.html">Av. Dorian FAUR</a></li>
+      <li><a href="<?=$url?>/index.php?page=av-dr-dan-adrian-caramidariu">Av. dr. Dan-Adrian CĂRĂMIDARIU</a></li>
+      <li><a href="<?=$url?>/index.php?page=av-dr-maximilian-andrei-druta">Av. dr. Maximilian-Andrei DRUȚĂ</a></li>
+      <li><a href="<?=$url?>/index.php?page=av-mihai-bunu">Av. Mihai BUNU</a></li>
+     <li><a href="<?=$url?>/index.php?page=av-dr-alexandra-bob">Av. dr. Alexandra BOB</a></li>
+      <li><a href="<?=$url?>/index.php?page=av-dorian-faur">Av. Dorian FAUR</a></li>
     </ul>
   </li>
 
   <li <?= (isset($page)&&$page=="publicatii") ? 'class="active"' : '' ?>>
-    <a href="<?=$url?>/publicatii.html">Publicații</a>
+    <a href="<?=$url?>/index.php?page=publicatii">Publicații</a>
   </li>
 
   <li <?= (isset($page)&&$page=="contact") ? 'class="active"' : '' ?>>
-    <a href="<?=$url?>/contact.html">Contact</a>
+    <a href="<?=$url?>/index.php?page=contact">Contact</a>
   </li>
 </ul>
                           </div>

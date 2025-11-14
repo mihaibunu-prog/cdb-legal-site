@@ -132,7 +132,7 @@
             </div>
 
             <!-- unde revenim după trimitere -->
-            <input type="hidden" name="return" value="<?=$url?>/contact.html">
+           <input type="hidden" name="return" value="<?=$url?>/index.php?page=contact">
 
             <div class="col-12">
               <button type="submit" class="pbmit-btn">

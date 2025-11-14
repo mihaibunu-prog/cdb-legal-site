@@ -10,7 +10,7 @@ $phone    = v('phone');
 $email    = v('email');
 $issue    = v('issue');
 $hp       = v('hp');           // honeypot
-$return   = v('return') ?: '/contact.html';
+$return   = v('return') ?: '/index.php?page=contact';
 
 // dacă honeypot are conținut, considerăm spam dar „success” pentru user
 if ($hp !== '') { header('Location: '.$return.'?sent=ok'); exit; }

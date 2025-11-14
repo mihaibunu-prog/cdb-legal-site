@@ -43,7 +43,7 @@
              var header_area =  $(this).closest('section').find( '.pbmit-ele-header-area');
               var columns = $(this).data('columns');
               var loop = $(this).data('loop');
-              var autoplay2 = $(this).data('autoplay');
+              var autoplayMode = $(this).data('autoplay');
               var autoplayspeed1 = $(this).data('autoplayspeed');
               var val_nav = $(this).data('arrows');
               var nav_arrow = $(this).data('arrows-class');                
@@ -145,6 +145,19 @@
               
              } else{          
               var numOfSlides;         
+            var autoplayConfig = false;
+            var autoplayDelay = parseInt(autoplayspeed1, 10);
+            if (isNaN(autoplayDelay) || autoplayDelay <= 0) {
+                autoplayDelay = 5000;
+            }
+            if (autoplayMode === true || autoplayMode === 'scroll') {
+                autoplayConfig = {
+                    delay: autoplayDelay,
+                    disableOnInteraction: false,
+                    stopOnLastSlide: loop !== true
+                };
+            }
+
             var swiper = new Swiper( '.pbmit-element-viewtype-carousel-' + x, { 
                 loop: loop, 
                 navigation: navigation_val,
@@ -156,6 +169,7 @@
                 speed: sl_speed, 
                 grabCursor: false,
                 centeredSlides: val_center,
+                autoplay: autoplayConfig,
                 breakpoints		  : {
                   1199 : {
                     slidesPerView	: responsive_items[0],
@@ -194,6 +208,41 @@
             }
 
           }
+            if (autoplayMode === 'scroll' && autoplayConfig && swiper.autoplay) {
+                swiper.autoplay.stop();
+                var startAutoplay = function () {
+                    setTimeout(function () {
+                        if (!swiper.destroyed) {
+                            swiper.autoplay.start();
+                        }
+                    }, 800);
+                };
+
+                var targetEl = carouselElement.get(0);
+                if (!targetEl) {
+                    startAutoplay();
+                } else if ('IntersectionObserver' in window) {
+                    var observer = new IntersectionObserver(function (entries) {
+                        entries.forEach(function (entry) {
+                            if (entry.isIntersecting) {
+                                observer.unobserve(entry.target);
+                                startAutoplay();
+                            }
+                        });
+                    }, { threshold: 0.55 });
+                    observer.observe(targetEl);
+                } else {
+                    var onScroll = function () {
+                        var rect = targetEl.getBoundingClientRect();
+                        if (rect.top <= window.innerHeight * 0.7) {
+                            window.removeEventListener('scroll', onScroll);
+                            startAutoplay();
+                        }
+                    };
+                    window.addEventListener('scroll', onScroll);
+                    onScroll();
+                }
+            }
             x = x + 1;             
         });
     function updatecircle(elm, cr, tl) {

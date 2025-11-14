@@ -80,7 +80,7 @@ include __DIR__ . '/header.php';
                            --><a
                               id="slider-1-slide-1-layer-8" 
                               class="rs-layer pbmit-rev-btn-effect rev-btn"
-                              href="<?=$url?>/despre-noi.html" target="_self"
+                              href="<?=$url?>/index.php?page=despre-noi" target="_self"
                               data-type="button"
                               data-rsp_ch="on"
                               data-xy="xo:30px;y:m;yo:215px,173px,124px,96px;"
@@ -155,7 +155,7 @@ include __DIR__ . '/header.php';
                            --><a
                               id="slider-1-slide-3-layer-8" 
                               class="rs-layer pbmit-rev-btn-effect rev-btn"
-                              href="<?=$url?>/contact.html" target="_self"
+                              href="<?=$url?>/index.php?page=contact" target="_self"
                               data-type="button"
                               data-rsp_ch="on"
                               data-xy="xo:30px;y:m;yo:215px,173px,124px,106px;"
@@ -211,28 +211,28 @@ include __DIR__ . '/header.php';
                         <article class="pbmit-service-style-2">
                            <div class="pbminfotech-post-item">
                               <h3 class="pbmit-service-title" data-text="Dreptul afacerilor">
-                                 <a href="dreptul-afacerilor.html">Dreptul afacerilor</a>
+                                 <a href="/index.php?page=dreptul-afacerilor">Dreptul afacerilor</a>
                               </h3> 
                            </div>
                         </article>
                         <article class="pbmit-service-style-2">
                            <div class="pbminfotech-post-item">
                               <h3 class="pbmit-service-title" data-text="Dreptul civil">
-                                 <a href="dreptul-civil.html">Dreptul civil</a>
+                                 <a href="/index.php?page=dreptul-civil">Dreptul civil</a>
                               </h3>
                            </div>
                         </article>
                         <article class="pbmit-service-style-2">
                            <div class="pbminfotech-post-item">
                               <h3 class="pbmit-service-title" data-text="Dreptul administrativ">
-                                 <a href="dreptul-administrativ.html">Dreptul administrativ</a>
+                                 <a href="/index.php?page=dreptul-administrativ">Dreptul administrativ</a>
                               </h3>
                            </div>
                         </article>
                         <article class="pbmit-service-style-2">
                            <div class="pbminfotech-post-item">
                               <h3 class="pbmit-service-title" data-text="Dreptul administrativ">
-                                 <a href="dreptul-penal.html">Dreptul penal</a>
+                                 <a href="/index.php?page=dreptul-penal">Dreptul penal</a>
                               </h3>
                            </div>
                         
@@ -353,7 +353,7 @@ include __DIR__ . '/header.php';
             <!-- Team Start -->
             <section class="pbmit-element-team-style-2" data-cursor="global-color">
                <div class="container-fluid">
-                  <div class="swiper-slider" data-autoplay="false" data-dots="false" data-arrows="false" data-columns="4" data-margin="30" data-effect="slide">
+                  <div class="swiper-slider" data-loop="false" data-autoplay="scroll" data-autoplayspeed="4500" data-dots="false" data-arrows="false" data-columns="4" data-margin="30" data-effect="slide">
                      <div class="swiper-wrapper">
                         <div class="swiper-slide">
                            <!-- Slide1 -->
@@ -381,14 +381,14 @@ include __DIR__ . '/header.php';
                                     </div>
                                     <div class="pbmit-featured-img-wrapper">
                                        <div class="pbmit-featured-wrapper">
-                                          <a href="av-dr-dan-adrian-caramidariu.html"><img src="photos/lawyers/av-dr-adrian-caramidariu.webp" class="img-fluid" alt="Av. dr. Dan-Adrian CĂRĂMIDARIU"></a>
+                                          <a href="/index.php?page=av-dr-dan-adrian-caramidariu"><img src="photos/lawyers/av-dr-adrian-caramidariu.webp" class="img-fluid" alt="Av. dr. Dan-Adrian CĂRĂMIDARIU"></a>
                                        </div>
                                     </div>
                                  </div>
                                  <div class="pbminfotech-box-content">
                                     <div class="pbminfotech-box-content-inner">
                                        <h3 class="pbmit-team-title">
-                                          <a href="av-dr-dan-adrian-caramidariu.html">Av. dr. Dan-Adrian CĂRĂMIDARIU</a></h3>
+                                          <a href="/index.php?page=av-dr-dan-adrian-caramidariu">Av. dr. Dan-Adrian CĂRĂMIDARIU</a></h3>
                                        <div class="pbminfotech-team-position">
                                           <div class="pbminfotech-box-team-position">Avocat asociat</div>
                                        </div>
@@ -423,14 +423,14 @@ include __DIR__ . '/header.php';
                                     </div>
                                     <div class="pbmit-featured-img-wrapper">
                                        <div class="pbmit-featured-wrapper">
-                                          <a href="av-dr-maximilian-andrei-druta.html"><img src="photos/lawyers/av-dr-maximilian-andrei-druta.webp" class="img-fluid" alt="Av. dr. Maximilian-Andrei DRUȚĂ"></a>
+                                          <a href="/index.php?page=av-dr-maximilian-andrei-druta"><img src="photos/lawyers/av-dr-maximilian-andrei-druta.webp" class="img-fluid" alt="Av. dr. Maximilian-Andrei DRUȚĂ"></a>
                                        </div>
                                     </div>
                                  </div>
                                  <div class="pbminfotech-box-content">
                                     <div class="pbminfotech-box-content-inner">
                                        <h3 class="pbmit-team-title">
-                                          <a href="av-dr-maximilian-andrei-druta.html">Av. dr. Maximilian-Andrei DRUȚĂ</a></h3>
+                                          <a href="/index.php?page=av-dr-maximilian-andrei-druta">Av. dr. Maximilian-Andrei DRUȚĂ</a></h3>
                                        <div class="pbminfotech-team-position">
                                           <div class="pbminfotech-box-team-position">Avocat asociat</div>
                                        </div>
@@ -460,14 +460,14 @@ include __DIR__ . '/header.php';
                                     </div>
                                     <div class="pbmit-featured-img-wrapper">
                                        <div class="pbmit-featured-wrapper">
-                                          <a href="av-mihai-bunu.html"><img src="photos/lawyers/av-mihai-bunu.webp" class="img-fluid" alt="Av. Mihai BUNU"></a>
+                                          <a href="/index.php?page=av-mihai-bunu"><img src="photos/lawyers/av-mihai-bunu.webp" class="img-fluid" alt="Av. Mihai BUNU"></a>
                                        </div>
                                     </div>
                                  </div>
                                  <div class="pbminfotech-box-content">
                                     <div class="pbminfotech-box-content-inner">
                                        <h3 class="pbmit-team-title">
-                                          <a href="av-mihai-bunu.html">Av. Mihai BUNU</a></h3>
+                                          <a href="/index.php?page=av-mihai-bunu">Av. Mihai BUNU</a></h3>
                                        <div class="pbminfotech-team-position">
                                           <div class="pbminfotech-box-team-position">Avocat asociat</div>
                                        </div>
@@ -497,14 +497,14 @@ include __DIR__ . '/header.php';
                                     </div>
                                     <div class="pbmit-featured-img-wrapper">
                                        <div class="pbmit-featured-wrapper">
-                                          <a href="av-dorian-faur.html"><img src="photos/lawyers/av-dorian-faur.webp" class="img-fluid" alt="Av. Dorian FAUR"></a>
+                                          <a href="/index.php?page=av-dorian-faur"><img src="photos/lawyers/av-dorian-faur.webp" class="img-fluid" alt="Av. Dorian FAUR"></a>
                                        </div>
                                     </div>
                                  </div>
                                  <div class="pbminfotech-box-content">
                                     <div class="pbminfotech-box-content-inner">
                                        <h3 class="pbmit-team-title">
-                                          <a href="av-dorian-faur.html">Av. Dorian FAUR</a></h3>
+                                          <a href="/index.php?page=av-dorian-faur">Av. Dorian FAUR</a></h3>
                                        <div class="pbminfotech-team-position">
                                           <div class="pbminfotech-box-team-position">Avocat colaborator</div>
                                        </div>
