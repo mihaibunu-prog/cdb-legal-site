@@ -103,7 +103,7 @@
     outline: none;
   }
 </style>
-        <form action="/send-contact.php" method="post" class="contact-form" novalidate>
+        <form action="/send-contact.php" method="post" class="contact-form" id="contact-form" novalidate>
           <div class="row g-3">
 
             <div class="col-12">

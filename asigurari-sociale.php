@@ -10,9 +10,8 @@
         </div>
         <div class="pbmit-breadcrumb">
           <div class="pbmit-breadcrumb-inner">
-            <span><a href="/" class="home"><span>CDB Legal</span></a></span>
-            <span class="sep"><i class="pbmit-base-icon-right-small"></i></span>
-            <span><span class="post-root current-item">Asigurări sociale</span></span>
+            <span class="visually-hidden"><a href="/" class="home"><span>Cărămidariu Druță Bunu SCA</span></a></span>
+            <span class="visually-hidden"><span class="post-root current-item">Asigurări sociale</span></span>
           </div>
         </div>
       </div>

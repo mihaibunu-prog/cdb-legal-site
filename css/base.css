@@ -272,9 +272,9 @@ INDEX:
  a.link-btn i, .link-btn a i{
      padding-left: 10px;
 }
- .pbmit-btn {
-     display: inline-block;
-     text-decoration: none;
+.pbmit-btn {
+    display: inline-block;
+    text-decoration: none;
      font-family: var(--pbmit-btn-typography-font-family);
      font-size: var(--pbmit-btn-typography-font-size);
      font-weight: var(--pbmit-btn-typography-variant);
@@ -293,8 +293,9 @@ INDEX:
      outline: none !important;
      -webkit-font-smoothing: antialiased;
      text-align: center;
-     position: relative;
-     padding-right: 30px;
+    position: relative;
+    padding-right: 30px;
+    list-style: none;
 }
 .pbmit-btn:before {
     position: absolute;
@@ -331,6 +332,29 @@ INDEX:
     right: -10px;
     left: auto;
     transition: all .5s ease;
+}
+.pbmit-btn.pbmit-btn-plain::before,
+.pbmit-btn.pbmit-btn-plain span::after{
+    display:none;
+}
+.pbmit-btn.pbmit-btn-plain{
+    padding-right:30px;
+    background:#0a1d35;
+    border:none;
+    box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+.pbmit-btn.pbmit-btn-plain::before{
+    display:none;
+}
+.pbmit-btn.pbmit-btn-plain span{
+    padding-right:0;
+}
+.pbmit-btn.pbmit-btn-plain:hover{
+    background:#b8967e;
+    color:var(--pbmit-white-color);
+}
+.pbmit-btn.pbmit-btn-plain:hover span{
+    color:var(--pbmit-white-color);
 }
 .pbmit-btn:hover{
     background-color: transparent;
@@ -978,4 +1002,13 @@ body .scroll-to-top:hover {
     -ms-transform: translateY(0);
     -o-transform: translateY(0);
     transform: translateY(0);
+}
+.pbmit-btn.pbmit-btn-plain::before{
+    display:none !important;
+}
+.pbmit-btn.pbmit-btn-plain:hover::before{
+    display:none !important;
+}
+.pbmit-btn.pbmit-btn-plain span::after{
+    display:none;
 }
